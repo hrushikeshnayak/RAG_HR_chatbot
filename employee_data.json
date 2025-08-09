@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "skills": ["Python", "Django", "REST API", "PostgreSQL", "Machine Learning", "Data Analysis"],
+    "experience_years": 5,
+    "past_projects": ["E-commerce Platform", "Data Analytics Dashboard", "ML Recommendation System"],
+    "availability": "available"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "skills": ["JavaScript", "React", "Node.js", "MongoDB", "AWS", "Docker"],
+    "experience_years": 4,
+    "past_projects": ["Social Media App", "Real-time Chat Application", "Cloud Migration Project"],
+    "availability": "busy"
+  },
+  {
+    "id": 3,
+    "name": "Carol Davis",
+    "skills": ["Java", "Spring Boot", "Microservices", "Kubernetes", "Jenkins", "DevOps"],
+    "experience_years": 6,
+    "past_projects": ["Banking System", "Microservices Architecture", "CI/CD Pipeline Setup"],
+    "availability": "available"
+  },
+  {
+    "id": 4,
+    "name": "David Wilson",
+    "skills": ["Python", "FastAPI", "Machine Learning", "TensorFlow", "Computer Vision", "Deep Learning"],
+    "experience_years": 3,
+    "past_projects": ["Image Recognition System", "Fraud Detection Model", "AI Chatbot"],
+    "availability": "available"
+  },
+  {
+    "id": 5,
+    "name": "Eva Brown",
+    "skills": ["React", "TypeScript", "GraphQL", "Next.js", "UI/UX Design", "Figma"],
+    "experience_years": 4,
+    "past_projects": ["Corporate Website", "Design System", "Mobile App UI"],
+    "availability": "available"
+  },
+  {
+    "id": 6,
+    "name": "Frank Miller",
+    "skills": ["C#", ".NET Core", "Azure", "SQL Server", "Entity Framework", "Blazor"],
+    "experience_years": 7,
+    "past_projects": ["Enterprise CRM", "Healthcare Management System", "Financial Dashboard"],
+    "availability": "busy"
+  },
+  {
+    "id": 7,
+    "name": "Grace Lee",
+    "skills": ["Python", "Data Science", "Pandas", "Scikit-learn", "Tableau", "SQL"],
+    "experience_years": 3,
+    "past_projects": ["Sales Forecasting", "Customer Segmentation", "Business Intelligence Dashboard"],
+    "availability": "available"
+  },
+  {
+    "id": 8,
+    "name": "Henry Taylor",
+    "skills": ["Go", "Kubernetes", "Docker", "Prometheus", "Grafana", "Cloud Native"],
+    "experience_years": 5,
+    "past_projects": ["Container Orchestration", "Monitoring System", "API Gateway"],
+    "availability": "available"
+  },
+  {
+    "id": 9,
+    "name": "Iris Chang",
+    "skills": ["PHP", "Laravel", "MySQL", "Redis", "Apache", "Linux"],
+    "experience_years": 4,
+    "past_projects": ["Content Management System", "E-learning Platform", "Inventory Management"],
+    "availability": "busy"
+  },
+  {
+    "id": 10,
+    "name": "Jack Anderson",
+    "skills": ["Ruby", "Ruby on Rails", "PostgreSQL", "Heroku", "Test-Driven Development", "Agile"],
+    "experience_years": 6,
+    "past_projects": ["Booking System", "Payment Gateway Integration", "API Development"],
+    "availability": "available"
+  },
+  {
+    "id": 11,
+    "name": "Kate Thompson",
+    "skills": ["Flutter", "Dart", "Firebase", "Mobile Development", "iOS", "Android"],
+    "experience_years": 3,
+    "past_projects": ["Fitness Tracking App", "Food Delivery App", "Social Networking App"],
+    "availability": "available"
+  },
+  {
+    "id": 12,
+    "name": "Liam Garcia",
+    "skills": ["Vue.js", "Nuxt.js", "Node.js", "Express", "MongoDB", "Socket.io"],
+    "experience_years": 4,
+    "past_projects": ["Real-time Collaboration Tool", "Project Management System", "Live Streaming Platform"],
+    "availability": "busy"
+  },
+  {
+    "id": 13,
+    "name": "Maya Patel",
+    "skills": ["Rust", "WebAssembly", "Systems Programming", "Performance Optimization", "Blockchain"],
+    "experience_years": 4,
+    "past_projects": ["High-Performance Trading System", "Blockchain Protocol", "WebAssembly Compiler"],
+    "availability": "available"
+  },
+  {
+    "id": 14,
+    "name": "Noah Rodriguez",
+    "skills": ["Scala", "Apache Spark", "Big Data", "Hadoop", "Kafka", "Data Engineering"],
+    "experience_years": 5,
+    "past_projects": ["Big Data Pipeline", "Real-time Analytics", "Data Lake Architecture"],
+    "availability": "available"
+  },
+  {
+    "id": 15,
+    "name": "Olivia Martinez",
+    "skills": ["Swift", "iOS Development", "Xcode", "Core Data", "SwiftUI", "App Store"],
+    "experience_years": 3,
+    "past_projects": ["Shopping App", "Health Tracking App", "Augmented Reality Game"],
+    "availability": "busy"
+  },
+  {
+    "id": 16,
+    "name": "Paul Kim",
+    "skills": ["Angular", "TypeScript", "RxJS", "NgRx", "Ionic", "Progressive Web Apps"],
+    "experience_years": 5,
+    "past_projects": ["Enterprise Dashboard", "PWA Development", "Cross-platform Mobile App"],
+    "availability": "available"
+  }
+]
